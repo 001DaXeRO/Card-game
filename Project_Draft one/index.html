@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Card Battle</title>
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://esm.sh/react@18",
+      "react-dom/client": "https://esm.sh/react-dom@18/client"
+    }
+  }
+  </script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <style>
+    :root {
+      --color-background-secondary: #1a1b26;
+      --color-border-tertiary: #414868;
+      --color-text-primary: #c0caf5;
+      --color-text-secondary: #9aa5ce;
+      --color-text-tertiary: #565f89;
+      --color-background-tertiary: #24283b;
+    }
+    body {
+      background-color: #0f0f14;
+      color: #fff;
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="text/babel" data-type="module">
+    import React from "react";
+    import { createRoot } from "react-dom/client";
+    import CardBattle from "./ClashCardBattle.jsx";
+
+    const root = createRoot(document.getElementById("root"));
+    root.render(<CardBattle />);
+  </script>
+</body>
+</html>
